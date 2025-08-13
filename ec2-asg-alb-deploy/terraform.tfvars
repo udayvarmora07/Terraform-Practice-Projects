@@ -1,0 +1,7 @@
+instance_type = "t2.micro"
+vpc_cidr      = "12.0.0.0/16"
+rds_instance_class = "db.t3.micro"
+rds_engine = "mysql"
+rds_engine_version = "8.0"
+db_username = "root"
+db_password = "Root1234"
